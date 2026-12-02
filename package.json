@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "magpie gateway middleware: explains masking placeholders ({{API_KEY_xxxxxxxx}}) to the model and how to treat them",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": [
     "magpie",
     "magpie-plugin",

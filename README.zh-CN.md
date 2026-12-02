@@ -71,4 +71,4 @@ magpie plugin options magpie-mask-context '{"lang": "zh"}'
 
 ## 许可
 
-MIT
+Apache-2.0
